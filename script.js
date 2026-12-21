@@ -14,8 +14,8 @@ const label = document.getElementById('music-label');
 music.volume = .55;
 function setMusic(playing) {
   button.setAttribute('aria-pressed', String(playing));
-  button.setAttribute('aria-label', playing ? 'إيقاف الأغنية' : 'تشغيل الأغنية ');
-  label.textContent = playing ? 'إيقاف الأغنية' : 'الأغنية';
+  button.setAttribute('aria-label', playing ? 'إيقاف الساوندتراك' : 'تشغيل الساوندتراك ');
+  label.textContent = playing ? 'إيقاف الساوندتراك' : 'الساوندتراك';
 }
 button.addEventListener('click', async () => {
   if (!music.paused) { music.pause(); return; }
