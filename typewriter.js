@@ -56,40 +56,40 @@
   const AudioContextClass = window.AudioContext || window.webkitAudioContext;
   if (!AudioContextClass) { sound.hidden = true; soundOn = false; }
 
-  function unlockAudio() {
-    if (!soundOn || !AudioContextClass) return;
-    try {
-      if (!audioContext) {
-        audioContext = new AudioContextClass();
-        clickBuffer = audioContext.createBuffer(1, Math.floor(audioContext.sampleRate * .046), audioContext.sampleRate);
-        const data = clickBuffer.getChannelData(0);
-        for (let n = 0; n < data.length; n++) {
-          const t = n / audioContext.sampleRate;
-          data[n] = ((Math.random() * 2 - 1) * Math.exp(-t * 105) +
-            .19 * Math.sin(2 * Math.PI * 740 * t) * Math.exp(-t * 95));
-        }
-      }
-      if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
-    } catch { /* Leave the visual animation usable if Web Audio is unavailable. */ }
-  }
-
-  // function keyClick(now) {
-  //   if (!soundOn || document.hidden || !audioContext || audioContext.state !== "running" || now - lastClick < 68) return;
+  // function unlockAudio() {
+  //   if (!soundOn || !AudioContextClass) return;
   //   try {
-  //     lastClick = now;
-  //     const source = audioContext.createBufferSource();
-  //     source.buffer = clickBuffer;
-  //     const filter = audioContext.createBiquadFilter();
-  //     filter.type = "bandpass";
-  //     filter.frequency.value = 1550 + Math.random() * 450;
-  //     filter.Q.value = .65;
-  //     const gain = audioContext.createGain();
-  //     gain.gain.value = .16;
-  //     source.connect(filter); filter.connect(gain); gain.connect(audioContext.destination);
-  //     source.start();
-  //     source.onended = () => { source.disconnect(); filter.disconnect(); gain.disconnect(); };
-  //   } catch {}
+  //     if (!audioContext) {
+  //       audioContext = new AudioContextClass();
+  //       clickBuffer = audioContext.createBuffer(1, Math.floor(audioContext.sampleRate * .046), audioContext.sampleRate);
+  //       const data = clickBuffer.getChannelData(0);
+  //       for (let n = 0; n < data.length; n++) {
+  //         const t = n / audioContext.sampleRate;
+  //         data[n] = ((Math.random() * 2 - 1) * Math.exp(-t * 105) +
+  //           .19 * Math.sin(2 * Math.PI * 740 * t) * Math.exp(-t * 95));
+  //       }
+  //     }
+  //     if (audioContext.state === "suspended") audioContext.resume().catch(() => {});
+  //   } catch { /* Leave the visual animation usable if Web Audio is unavailable. */ }
   // }
+
+  function keyClick(now) {
+    if (!soundOn || document.hidden || !audioContext || audioContext.state !== "running" || now - lastClick < 68) return;
+    try {
+      lastClick = now;
+      const source = audioContext.createBufferSource();
+      source.buffer = clickBuffer;
+      const filter = audioContext.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = 1550 + Math.random() * 450;
+      filter.Q.value = .65;
+      const gain = audioContext.createGain();
+      gain.gain.value = .16;
+      source.connect(filter); filter.connect(gain); gain.connect(audioContext.destination);
+      source.start();
+      source.onended = () => { source.disconnect(); filter.disconnect(); gain.disconnect(); };
+    } catch {}
+  }
 
   // sound.addEventListener("click", () => {
   //   soundOn = !soundOn;
