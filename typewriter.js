@@ -42,7 +42,7 @@
   const sound = document.createElement("button");
   sound.type = "button";
   sound.setAttribute("aria-pressed", "true");
-  sound.textContent = "صوت المفاتيح: تشغيل";
+  // sound.textContent = "صوت المفاتيح: تشغيل";
   const action = document.createElement("button");
   action.type = "button";
   action.className = "tw-action";
@@ -91,12 +91,12 @@
     } catch {}
   }
 
-  sound.addEventListener("click", () => {
-    soundOn = !soundOn;
-    sound.setAttribute("aria-pressed", String(soundOn));
-    sound.textContent = soundOn ? "صوت المفاتيح: تشغيل" : "صوت المفاتيح: إيقاف";
-    if (soundOn) unlockAudio();
-  });
+  // sound.addEventListener("click", () => {
+  //   soundOn = !soundOn;
+  //   sound.setAttribute("aria-pressed", String(soundOn));
+  //   sound.textContent = soundOn ? "صوت المفاتيح: تشغيل" : "صوت المفاتيح: إيقاف";
+  //   if (soundOn) unlockAudio();
+  // });
 
   const segments = typeof Intl.Segmenter === "function" ? new Intl.Segmenter("ar", { granularity: "grapheme" }) : null;
   const split = value => segments ? Array.from(segments.segment(value), x => x.segment) : Array.from(value);
