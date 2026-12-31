@@ -174,22 +174,38 @@
   form.addEventListener('submit', e => {
     e.preventDefault();
 
-    if (input.value.replace(/\D/g, '') === '26071998') {
-      lock.close();
-      lock.remove();
+if (input.value.replace(/\D/g, '') === '26071998') {
 
-      const startGift = document.getElementById('start-gift');
-      const music = document.getElementById('soundtrack');
+  input.blur();
+  lock.close();
+  lock.remove();
 
-      if (startGift) {
-        startGift.click();
-      } else if (music) {
-        music.play().catch(() => {});
-      }
+  // إزالة الشاشة الافتتاحية القديمة إن وجدت
+  document.getElementById('intro-screen')?.remove();
 
-    } else {
-      error.textContent = 'اوح ماتعرفين تاريخ ميلادككككك';
-    }
+  document.body.style.overflow = '';
+
+  // تشغيل الأغنية
+  const music = document.getElementById('soundtrack');
+
+  if (music) {
+    music.play().catch(() => {});
+  }
+
+  // الانتقال إلى بداية الموقع
+  document.documentElement.style.scrollBehavior = 'auto';
+
+  window.scrollTo(0, 0);
+
+  // معالجة تأخير اختفاء لوحة المفاتيح في Safari
+  setTimeout(() => {
+    window.scrollTo(0, 0);
+    document.documentElement.style.scrollBehavior = '';
+  }, 350);
+
+} else {
+  error.textContent = 'معقولة نسيتي تاريخ ميلادك؟ 😂';
+}
   });
 })();
 </script>
