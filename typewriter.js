@@ -73,23 +73,23 @@
     } catch { /* Leave the visual animation usable if Web Audio is unavailable. */ }
   }
 
-  function keyClick(now) {
-    if (!soundOn || document.hidden || !audioContext || audioContext.state !== "running" || now - lastClick < 68) return;
-    try {
-      lastClick = now;
-      const source = audioContext.createBufferSource();
-      source.buffer = clickBuffer;
-      const filter = audioContext.createBiquadFilter();
-      filter.type = "bandpass";
-      filter.frequency.value = 1550 + Math.random() * 450;
-      filter.Q.value = .65;
-      const gain = audioContext.createGain();
-      gain.gain.value = .16;
-      source.connect(filter); filter.connect(gain); gain.connect(audioContext.destination);
-      source.start();
-      source.onended = () => { source.disconnect(); filter.disconnect(); gain.disconnect(); };
-    } catch {}
-  }
+  // function keyClick(now) {
+  //   if (!soundOn || document.hidden || !audioContext || audioContext.state !== "running" || now - lastClick < 68) return;
+  //   try {
+  //     lastClick = now;
+  //     const source = audioContext.createBufferSource();
+  //     source.buffer = clickBuffer;
+  //     const filter = audioContext.createBiquadFilter();
+  //     filter.type = "bandpass";
+  //     filter.frequency.value = 1550 + Math.random() * 450;
+  //     filter.Q.value = .65;
+  //     const gain = audioContext.createGain();
+  //     gain.gain.value = .16;
+  //     source.connect(filter); filter.connect(gain); gain.connect(audioContext.destination);
+  //     source.start();
+  //     source.onended = () => { source.disconnect(); filter.disconnect(); gain.disconnect(); };
+  //   } catch {}
+  // }
 
   // sound.addEventListener("click", () => {
   //   soundOn = !soundOn;
