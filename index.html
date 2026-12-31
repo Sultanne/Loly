@@ -1,225 +1,121 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="theme-color" content="#17130f" />
-<meta name="description" content="إلى لجين، رسالة صعنونه مع بداية السنة الجديدة." />
-<meta name="robots" content="noindex,nofollow" />
-<title>إلى لجين — 1 يناير 2027</title>
-<link rel="preload" href="assets/arabic.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="typewriter.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إهداء خاص</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100svh;
+            display: grid;
+            place-items: center;
+            background: radial-gradient(#30231c, #100d0b);
+            color: #eee5d5;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 380px;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .date {
+            color: #c5a479;
+            letter-spacing: 5px;
+        }
+
+        h2 {
+            line-height: 1.8;
+            font-weight: normal;
+        }
+
+        input {
+            width: 100%;
+            padding: 16px;
+            margin: 20px 0;
+            background: #ffffff08;
+            border: 1px solid #c5a479;
+            border-radius: 5px;
+            color: white;
+            font-size: 22px;
+            text-align: center;
+            direction: ltr;
+        }
+
+        button {
+            background: #68342b;
+            color: #eee5d5;
+            border: 1px solid #c5a479;
+            padding: 14px 40px;
+            border-radius: 5px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        #error {
+            color: #e9a29a;
+            min-height: 24px;
+        }
+    </style>
 </head>
+
 <body>
-<a class="skip" href="#letter">الانتقال إلى الرسالة</a>
-<main>
-  <section class="hero" id="beginning" aria-labelledby="hero-title">
-    <div class="hero-photo" role="img" aria-label="رسالة مختومة على مكتب خشبي بجانب شمعة ونافذة ليلية"></div>
-    <div class="hero-vignette"></div>
-    <header class="header">
-      <div class="mark" lang="en" dir="ltr"> L</div>
-      <button type="button" class="music-toggle" id="music-button" aria-pressed="false" aria-label="تشغيل الموسيقى الهادئة">
-        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        <span id="music-label">الموسيقى</span>
-      </button>
-    </header>
-    <div class="hero-content">
-      <div class="date" lang="en" dir="ltr">01 <span>.</span> 01 <span>.</span> 2027</div>
-      <div class="ornament" aria-hidden="true"><i></i><b>✧</b><i></i></div>
-      <p class="intro">في أول يوم من السنة الجديدة</p>
-      <h1 id="hero-title">إلى لجين</h1>
-      <p class="subtitle">لأن بعض الأشخاص يخلون للأيام معنى أجمل.</p>
-      <p class="english" lang="en" dir="ltr">A little something, just for you Queen.</p>
-      <button type="button" class="open-button" id="open-button"><span class="envelope-icon" aria-hidden="true"></span> افتحي رسالتك</button>
-    </div>
-    <div class="hero-footer"><span>الجمعة، ١ يناير ٢٠٢٧</span><span lang="en" dir="ltr">FROM Noni...</span></div>
-  </section>
-  <section class="letter-section" id="letter" aria-labelledby="letter-heading">
-    <div class="section-heading">
-      <span class="section-kicker" lang="en" dir="ltr">A NOTE FOR THE NEW YEAR</span>
-      <h2 id="letter-heading">مابين كل شي صار بالسنة هذي...</h2>
-      <p>بعض الذكريات تبقى معنا مهما مر الوقت.</p>
-    </div>
-    <article class="paper" id="paper" tabindex="-1">
-      <div class="paper-frame" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-      <div class="paper-date">١ يناير ٢٠٢٧</div>
-      <div class="paper-ornament" aria-hidden="true">❦</div>
-      <h3>لجين،</h3>
-      <p>قبل أن تبدأ قصة السنة هذي، بغيت أقول لك شي يمكن ما تقوله الكلمات بالشكل الكافي: شكرا لأنك كنتي جزء في هذي السنة وكنتي أفضل جزء فيها.</p>
-      <p>من بين كل الأشياء اللي صارت في ٢٠٢٦ وجودك كان أجمل شيء فيها. من السوالف والضحك والفضفضه، إلى جلساتنا الخفيفة بالمواقف اللي يمكن تمر على غيري عادية، لكنها بالنسبة لي احلى من عادية وجدا جميلة وما أنساها.</p>
-      <p>شكرا على كل لحظة حلوة وعلى كل مرة صار فيها يوم عادي أجمل بسببك وبوجودك. مبسوط مره ان الحياة عرفتني عليك، ومره ممتن لكل شيء حلو سويتيه وأضفتيه لأيامي ولحياتي.</p>
-      <p>أتمنى أن تكون ٢٠٢٧ سنة لطيفة وخفيفة عليك ومليانة فرص حلوه وتكون كلها نجاح وراحة البال، وأنك تحققين كل الأشياء اللي تتمنينها بحياتك وتكون سنة خير يارب وتكونين دائما بصحة وعافية وراحة وخير وسعادة ولا ينقطع الخير منك ابداً يارب. أتمنى أنك تشوفين في كل يوم سبب للبسمه على وجهك، وان يكون دربك أقرب للأماكن والأحلام اللي تحبينها وتتمنينها يا أفضل إنسانه بالدنيا ويا أطيب قلب بالكون.</p>
-      <p>ولو قالولي بترجع تعيد شي واحد في حياتك وش بتعيد بقول لرجع أعيد اللقاء معاك دائما لأنك مو بس احلى شي صار لي في السنة ذي انتي احلى شي  صار لي بحياتي من يوم انولدت يا لجين :white_heart:</p>
-      <p>سنة ٢٠٢٦ هي اكثر سنة صار لي فيها أشياء وتغيرت فيها أشياء وكانت سنة حلوه وصعبه وزقه بنفس الوقت سنة مليانه أشياء جديده بحياتي وغريبه بس والله يا لجين ويعلم ربي انك أجمل شي حصل لي اني تعرفت عليك والله يخليك ويدومك ويحفظك يا لجين بكل ثانيه بحياتك :white_heart:</p>
-      <p>وانا اسف على كل غلط سويته بحقك يا لجين وكل ثانيه زعلتك فيها وفيه كل تصرف طلع مني وضايقك واتمنى انك تسامحيني وبداية سنة جديدة يعني بداية صفحة جديدة والقلم بيدك اكتبي بالصفحة زي ما تبين وانا اوعدك ان شاء الله اني بغير نفسي للأفضل عشانك يا لجين وزي ما يقول لويس في ريزيدنت ٤ "People can change right?”  وانا اقول ايه الناس تتغير عشان الناس الثانين المهمين بحياتهم وانتي مو بس مهمه انتي الاهم بحياتي وبتغير مره وثنتين ومليونين لين اكون انسان كويس بحياتك زي ما انتي انسانه كويسه بحياتي :white_heart:</p>
-      <p>لجين انتي مستحيل تستوعبين قد ايش أنا أقدرك مستحيل محد بيفهمني أبدا لجين انتي اسنانه عظيمة بشكل ما تتصورينه اعظم مخلوق عايش معانا الآن والله وما أجاملك وأفعالك وتصرفاتك وتفكيرك واهتمامك وحنانك وكل شي فيك يثبت الشي ذا يا لجين عطيني غلطه وحده فيك والله مافيه والله والله مافيه صحيح الإنسان ممكن يكون اعمى اتجاه من يعز عليه ولكن انتي غير والله وماني اعمى أعرفك واعرف قلبك الأبيض زي الورد الأبيض والله انك أنقى من موية المطر واطهر من المعقمات الطبية وكل شي يا لجين ياخي وش اقول وش اخلي يا جعلني ما أشوفك زعلانه بالسنة ذي أبدا والله لا يحرمك من الضحكة والوناسه والله يدوم عليك الخير والراحة والطمأنينة والسعادة والصحة والعافية وكل شي تحبينه وتتمنيه وترتاحين له والله يبعد عنك الحزن والزعل والضيق والنكد وكل شي سيء في هذي الحياه ولو انا كنت انسان سيء الله يخليني انسان كويس واقعد انشب لك كل يوم</p>
-      <p>تعرفين لجين لما تلقين انسان تقدر تكون انت بطبيعتك وما تتصنع ولا شي تكون على راحتك وكذا ما تضغط نفسك عشان تسوي شي او ترد وشخص كذا تحس بالأمان معاه ورااااحة راحة عجيبه والله وكذا ياخي انسان انت تشوف نفسك عادي تسوي اي شي وتدري انه بيكون معاك مو ضدك أبدا هذي انتي بالنسبة لي حرفيا </p>
-      <p>والله والله والله يا لجين انك انتي شمعة الدنيا ذي ولو انطفيتي الدنيا كلها تنطفي معاك انتي تنورين اي مكان تحطين فيك رجلك</p>
-      <p>أتمنى من اعظم انسانه بالدنيا ذي انها كل ما تغمض عينها وتفتحها بعدها انها بس تشوف خير بحياتها وبس</p>
-      <p>ولو كان باقي لي شي واحد في حياتي اسويه قبل ما اموت ف بيكون اني احاول اخليك تضحكين لأني اشوفك مبتسمه ذا يكفي عن الدنيا ومافيها والله 🙏🏼</p>
-      <p>ومو يقولون الشخص له من اسمه نصيب ف والله ان لك من اسمك نصيب انتي نقيه ولمّاعه بالدنيا ذي وصاحبة قيمة عاليه وأغلى من الفضة والذهب والألماس وكل شي</p>
-      <p>لجين انتي اذكى انسانه شفتها بحياتي والله حتى والحديد ناقص انك تذهليني بذكائك وتصرفاتك اجل لو رجع الحديد ان شاء الله على خير وش بتسوين </p>
-      <p>شكرا يا لجين لأنك كنتي احلى شي صار لي في ٢٠٢٦ الله يخليك ويدومك للأبد يارب صدقيني اقولك الكلام ذا من داخلي وبكل صدق انتي افضل شي عرفته وأفضل شي صار لي وانتي والله نادره  يا لجين ف شكرا</p>
-      <p>Your the kindest and nicest person in this world Loly</p>
-      <p class="last-paragraph">كل عام وأنتي بخير يا لجين وكل عام وأنتي أقرب لكل ما يسعدك ❣️.</p>
-      <div class="signature"><span>ومع تحيات التفخ</span><strong>سلطان</strong><small lang="en" dir="ltr">Noni</small></div>
-      <div class="seal" aria-label="ختم الرسالة">S</div>
-    </article>
-  </section>
-  <section class="closing" aria-label="أمنية العام الجديد">
-    <div class="closing-photo"></div>
-    <div class="closing-inner">
-      <div class="butterfly" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
-      <p class="closing-small" lang="en" dir="ltr">Here's to a beautiful year.</p>
-      <h2>أتمنى لكي عام<br>يشبه روحك الحلوه.</h2>
-      <div class="ornament" aria-hidden="true"><i></i><b>✧</b><i></i></div>
-      <p>وين ما تاخذك الحياة، أتمنى انها تاخذك إلى كل ما تحبين.</p>
-      <a class="return-link" href="#beginning">الرجعة للبداية</a>
-    </div>
-    <footer lang="en" dir="ltr">01.01.2027 <span>·</span> For Lujain</footer>
-  </section>
-</main>
-<audio id="soundtrack" loop preload="none" src="assets/quiet-january.mp3"></audio>
-<script src="script.js"></script>
-<script src="typewriter.js"></script>
-<style>
-  #gift-lock[open] {
-    position: fixed;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    max-width: none;
-    max-height: none;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 25px;
-    border: none;
-    background: radial-gradient(#30231c, #100d0b);
-    color: #eee5d5;
-    display: grid;
-    place-items: center;
-    text-align: center;
-    font-family: inherit;
-  }
 
-  #gift-lock form {
-    width: 100%;
-    max-width: 380px;
-  }
+    <form class="container" id="lock-form">
 
-  #gift-lock input {
-    box-sizing: border-box;
-    width: 100%;
-    padding: 16px;
-    margin: 20px 0;
-    background: #ffffff08;
-    border: 1px solid #c5a479;
-    border-radius: 5px;
-    color: white;
-    font-size: 22px;
-    text-align: center;
-    direction: ltr;
-  }
+        <p class="date">01.01.2027</p>
 
-  #gift-lock button {
-    background: #68342b;
-    border: 1px solid #c5a479;
-    color: #eee5d5;
-    padding: 12px 35px;
-    font-size: 18px;
-    border-radius: 4px;
-    cursor: pointer;
-  }
+        <h2>متى تاريخ ميلاد أعظم شخص انولد بالدنيا؟</h2>
 
-  #lock-error {
-    color: #e9a29a;
-    min-height: 24px;
-  }
-</style>
+        <input
+            type="text"
+            id="password"
+            placeholder="DD/MM/YYYY"
+            inputmode="numeric"
+            maxlength="10"
+            autocomplete="off"
+            required
+        >
 
-<dialog id="gift-lock" dir="rtl">
-  <form id="lock-form">
-    <p>01.01.2027</p>
+        <button type="submit">فتح الإهداء</button>
 
-    <h2>متى تاريخ ميلاد أعظم شخص انولد بالدنيا؟</h2>
+        <p id="error" role="status"></p>
 
-    <input
-      id="birth-date"
-      type="text"
-      inputmode="numeric"
-      placeholder="DD/MM/YYYY"
-      maxlength="10"
-      autocomplete="off"
-      required
-    >
+    </form>
 
-    <button type="submit">فتح الهدية الصعنونه</button>
+    <script>
+        const input = document.getElementById('password');
 
-    <p id="lock-error" role="status"></p>
-  </form>
-</dialog>
+        input.addEventListener('input', () => {
+            let digits = input.value.replace(/\D/g, '').slice(0, 8);
 
-<script>
-(() => {
-  const lock = document.getElementById('gift-lock');
-  const input = document.getElementById('birth-date');
-  const form = document.getElementById('lock-form');
-  const error = document.getElementById('lock-error');
+            input.value = [
+                digits.slice(0, 2),
+                digits.slice(2, 4),
+                digits.slice(4, 8)
+            ].filter(Boolean).join('/');
+        });
 
-  lock.showModal();
+        document.getElementById('lock-form')
+            .addEventListener('submit', (e) => {
+                e.preventDefault();
 
-  lock.addEventListener('cancel', e => {
-    e.preventDefault();
-  });
+                if (input.value === '26/07/1998') {
+                    window.location.replace('./gift.html');
+                } else {
+                    document.getElementById('error').textContent =
+                        'معقولة نسيتي تاريخ ميلادك؟ 😂';
+                }
+            });
+    </script>
 
-  input.addEventListener('input', () => {
-    let digits = input.value.replace(/\D/g, '').slice(0, 8);
-
-    input.value = [
-      digits.slice(0, 2),
-      digits.slice(2, 4),
-      digits.slice(4, 8)
-    ].filter(Boolean).join('/');
-  });
-
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-
-if (input.value.replace(/\D/g, '') === '26071998') {
-
-  input.blur();
-  lock.close();
-  lock.remove();
-
-  // إزالة الشاشة الافتتاحية القديمة إن وجدت
-  document.getElementById('intro-screen')?.remove();
-
-  document.body.style.overflow = '';
-
-  // تشغيل الأغنية
-  const music = document.getElementById('soundtrack');
-
-  if (music) {
-    music.play().catch(() => {});
-  }
-
-  // الانتقال إلى بداية الموقع
-  document.documentElement.style.scrollBehavior = 'auto';
-
-  window.scrollTo(0, 0);
-
-  // معالجة تأخير اختفاء لوحة المفاتيح في Safari
-  setTimeout(() => {
-    window.scrollTo(0, 0);
-    document.documentElement.style.scrollBehavior = '';
-  }, 350);
-
-} else {
-  error.textContent = 'معقولة نسيتي تاريخ ميلادك؟ 😂';
-}
-  });
-})();
-</script>
 </body>
 </html>
